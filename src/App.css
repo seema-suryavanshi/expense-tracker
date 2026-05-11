@@ -1,0 +1,139 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f4f4f4;
+}
+
+.app{
+  max-width:900px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:30px;
+  font-size:60px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  margin-bottom:20px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.section-title{
+  margin-bottom:20px;
+}
+
+input,
+select,
+button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+
+button{
+  background:black;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+.expense-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.total{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.category-item{
+  margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+  h1{
+    font-size:40px;
+  }
+
+  .expense-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  margin-bottom:15px;
+  gap:20px;
+}
+
+.expense-info h3{
+  font-size:30px;
+  margin-bottom:8px;
+  text-transform:uppercase;
+}
+
+.expense-info p{
+  color:#666;
+  font-size:18px;
+}
+
+.expense-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.expense-right h3{
+  font-size:28px;
+}
+
+.delete-btn{
+  width:auto;
+  padding:10px 18px;
+  background:black;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+
+  .expense-item{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .expense-right{
+    width:100%;
+    justify-content:space-between;
+  }
+
+}
+
+}
