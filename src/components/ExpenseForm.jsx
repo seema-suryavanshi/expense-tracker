@@ -1,3 +1,4 @@
+import { FaPlusCircle } from 'react-icons/fa';
 import { useState } from 'react';
 
 function ExpenseForm({ addExpense }) {
@@ -57,8 +58,9 @@ function ExpenseForm({ addExpense }) {
       <br /><br />
 
       <button onClick={handleAdd}>
-        Add Expense
-      </button>
+  <FaPlusCircle />
+  Add Expense
+</button>
 
     </div>
   );

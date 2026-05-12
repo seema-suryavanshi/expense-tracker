@@ -7,7 +7,13 @@ function ExpenseList({ expenses, deleteExpense }) {
       <h2 className="section-title">
         Expense List
       </h2>
+{expenses.length === 0 && (
 
+  <p>
+    No expenses added yet 🚀
+  </p>
+
+)}
       {expenses.map((item) => (
 
         <div
@@ -19,8 +25,11 @@ function ExpenseList({ expenses, deleteExpense }) {
 
             <h3>{item.name}</h3>
 
-            <p>{item.category}</p>
-
+            <p
+  className={`badge ${item.category.toLowerCase()}`}
+>
+  {item.category}
+</p>
           </div>
 
           <div className="expense-right">
